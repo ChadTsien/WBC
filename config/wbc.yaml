@@ -25,10 +25,10 @@ limits:
   q_max: [3.14, 3.14, 0.38, 3.14, 0.33, 1.58]
   dq_max: [2.0, 2.0, 0.15, 3.0, 3.0, 3.0]
   ddq_max: [10.0, 10.0, 1.0, 15.0, 15.0, 15.0]
-  v_max: 0.18
+  v_max: 0.18     # 最大速度
   omega_max: 0.4
   dv_max: 0.15    # 底盘加速度
-  domega_max: 0.4
+  domega_max: 0.4  
   position_margin: 0.05
   position_gain: 5.0
 
